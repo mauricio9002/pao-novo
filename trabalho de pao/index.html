@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Café & Pão de Queijo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>inconfidente do <span>Café</span></h1>
+        </div>
+        <nav>
+            <a href="#menu">Cardápio</a>
+            <a href="#cart">Meu Pedido</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Pão de Queijo Quentinho & Café Moído na Hora</h2>
+        <p>O verdadeiro sabor de Minas Gerais na sua mesa.</p>
+    </section>
+
+    <main class="container" id="menu">
+        <div>
+            <h3 class="menu-title">Nosso Cardápio</h3>
+            <div class="products-grid">
+                
+                <!-- Produto 1 -->
+                <div class="product-card">
+                    <img src="imagens/img-6771.jpg" alt="pão de Queijo Tradicional" class="product-img">
+                    <div class="product-img img-pdq-tradicional"></div>
+                    <div class="product-info">
+                        <h4 class="product-name">Pão de Queijo Tradicional</h4>
+                        <p class="product-price">R$ 4,50</p>
+                        <button class="btn-add" onclick="addItem('Pão de Queijo Tradicional', 4.50)">Adicionar</button>
+                    </div>
+                </div>
+
+                <!-- Produto 2 -->
+                <div class="product-card">
+                    <img src="imagens/pão-queijo-recheado-catupiry.jpg" alt="pão de Queijo Recheado" class="product-img">
+                    <div class="product-img img-pdq-recheado"></div>
+                    <div class="product-info">
+                        <h4 class="product-name">Pão de Queijo Recheado (Catupiry)</h4>
+                        <p class="product-price">R$ 6,50</p>
+                        <button class="btn-add" onclick="addItem('Pão de Queijo Recheado (Catupiry)', 6.50)">Adicionar</button>
+                    </div>
+                </div>
+
+                <!-- Produto 3 -->
+                <div class="product-card">
+                    <img src="imagens/café.jfif" alt="Xícara de Café Espresso" class="product-img">
+                    <div class="product-img img-cafe-espresso"></div>
+                    <div class="product-info">
+                        <h4 class="product-name">Café Espresso</h4>
+                        <p class="product-price">R$ 5,00</p>
+                        <button class="btn-add" onclick="addItem('Café Espresso', 5.00)">Adicionar</button>
+                    </div>
+                </div>
+
+                <!-- Produto 4 -->
+                <div class="product-card">
+                    <img src="imagens/café especial.webp" alt="Xícara de Cappuccino" class="product-img">
+                    <div class="product-img img-cappuccino"></div>
+                    <div class="product-info">
+                        <h4 class="product-name">Cappuccino Especial</h4>
+                        <p class="product-price">R$ 8,50</p>
+                        <button class="btn-add" onclick="addItem('Cappuccino Especial', 8.50)">Adicionar</button>
+                    </div>
+                </div>
+
+            
+        
+
+              <!-- Produto 5 -->
+              <div class="product-card">
+                  <img src="imagens/pao de goiabada.jfif" alt="pão de queijo Recheado" class="product-img">
+                  <div class="product-img img-pdq-tradicional"></div>
+                  <div class="product-info">
+                      <h4 class="product-name">pão de queijo Recheado com goiabada</h4>
+                      <p class="product-price">R$ 6,50</p>
+                      <button class="btn-add" onclick="addItem('Pão de Queijo Recheado', 6.50)">Adicionar</button>
+                  </div>
+              </div>
+
+              
+              
+              <!-- Produto 6 -->
+              <div class="product-card">
+                <img src="imagens/estecial.jfif" alt="pão de queijo Recheado" class="product-img">
+                <div class="product-img img-pdq-tradicional"></div>
+                <div class="product-info">
+                    <h4 class="product-name">pão de queijo Recheado com goiabada e catupiry</h4>
+                    <p class="product-price">R$ 6,50</p>
+                    <button class="btn-add" onclick="addItem('Pão de Queijo Recheado', 7.50)">Adicionar</button>
+                </div>
+            </div>
+        </div>
+
+        
+    
+
+     
+
+
+
+        <aside class="cart-sidebar" id="cart">
+            <h3 class="cart-title">Seu Carrinho</h3>
+            <div class="cart-items" id="cart-items">
+                <p class="cart-empty-message">Seu carrinho está vazio.</p>
+            </div>
+            
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-value">R$ 0,00</span>
+            </div>
+
+            <div class="checkout-buttons">
+                <button class="btn-order" onclick="checkout('pedir')">💬 Pedir via WhatsApp</button>
+                <button class="btn-buy" onclick="checkout('comprar')">💳 Comprar Online (Cartão/Pix)</button>
+            </div>
+        </aside>
+    </main>
+
+
+</body>
+</html>
